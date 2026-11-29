@@ -4,17 +4,6 @@
 ### तक्रार मित्र · *Complaint Friend*
 
 **Speak a civic problem in your own language. Get a formal complaint, a follow-up plan and a tracking link. No government system required.**
-
-![React](https://img.shields.io/badge/React-19-20232a?logo=react&logoColor=61dafb)
-![Vite](https://img.shields.io/badge/Vite-build-646cff?logo=vite&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-3.4-0ea5e9?logo=tailwindcss&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-ready-2496ed?logo=docker&logoColor=white)
-![Languages](https://img.shields.io/badge/languages-6-8b5cf6)
-![Works offline](https://img.shields.io/badge/works-offline-10b981)
-![API keys](https://img.shields.io/badge/API%20keys-not%20required-10b981)
-
-<img src="docs/screenshots/03-understood.png" alt="Takrar Mitra voice complaint screen" width="900">
-
 </div>
 
 ---
@@ -36,17 +25,6 @@ Takrar Mitra is a voice-first complaint companion.
 5. A **City Dashboard** turns every complaint into an operations view for ward officers and civic groups.
 
 It does not depend on any municipality, portal or API. Everything it needs runs in the browser.
-
-## Screens
-
-| | |
-|:--:|:--:|
-| **Pick a language** | **Speak, type or dictate** |
-| <img src="docs/screenshots/01-language.png" width="440"> | <img src="docs/screenshots/02-voice.png" width="440"> |
-| **Read-back and filing** | **Track and escalate** |
-| <img src="docs/screenshots/04-letter.png" width="440"> | <img src="docs/screenshots/05-tracking.png" width="440"> |
-| **City Dashboard** | **Same dashboard in Hindi** |
-| <img src="docs/screenshots/06-dashboard.png" width="440"> | <img src="docs/screenshots/07-dashboard-hindi.png" width="440"> |
 
 ## Features
 
@@ -157,7 +135,7 @@ Vite embeds these in the browser bundle at build time, so use a restricted, low-
 ├── Dockerfile                # Node build -> nginx
 ├── nginx.conf                # serves the app on port 3000
 ├── .env.example              # optional settings, empty placeholders
-├── docs/screenshots/         # images used in this README
+├── docs/screenshots/         # optional project screenshots
 └── src/
     ├── main.jsx
     ├── App.jsx               # screens, voice flow, tracking, translator, SOS
