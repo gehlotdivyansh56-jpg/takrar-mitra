@@ -177,7 +177,3 @@ Vite embeds these in the browser bundle at build time, so use a restricted, low-
 - Offline speech recognition for low-connectivity areas.
 
 ---
-
-<div align="center">
-Built so that anyone, in any language, can be heard.
-</div>
