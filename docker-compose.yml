@@ -1,0 +1,13 @@
+services:
+  takrar-mitra:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        # Vite bakes these in at build time. Empty = offline mode ("AI key not set").
+        VITE_LLM_API_KEY: ${VITE_LLM_API_KEY:-}
+        VITE_LLM_MODEL: ${VITE_LLM_MODEL:-}
+    container_name: takrar-mitra-app
+    ports:
+      - "3000:3000"
+    restart: always
