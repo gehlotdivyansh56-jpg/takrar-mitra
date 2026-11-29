@@ -1,7 +1,7 @@
 <div align="center">
 
 # Takrar Mitra
-### तक्रार मित्र · *Complaint Friend*
+### तक्रार मित्र 
 
 **Speak a civic problem in your own language. Get a formal complaint, a follow-up plan and a tracking link. No government system required.**
 
