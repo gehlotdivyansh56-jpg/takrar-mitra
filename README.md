@@ -4,6 +4,15 @@
 ### तक्रार मित्र · *Complaint Friend*
 
 **Speak a civic problem in your own language. Get a formal complaint, a follow-up plan and a tracking link. No government system required.**
+
+![React](https://img.shields.io/badge/React-19-20232a?logo=react&logoColor=61dafb)
+![Vite](https://img.shields.io/badge/Vite-build-646cff?logo=vite&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-3.4-0ea5e9?logo=tailwindcss&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-ready-2496ed?logo=docker&logoColor=white)
+![Languages](https://img.shields.io/badge/languages-6-8b5cf6)
+![Works offline](https://img.shields.io/badge/works-offline-10b981)
+![API keys](https://img.shields.io/badge/API%20keys-not%20required-10b981)
+
 </div>
 
 ---
